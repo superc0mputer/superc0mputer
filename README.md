@@ -10,7 +10,6 @@ people using them: game AI, XR and serious games.
 
 ### Let's connect! <img src="https://emojis.slackmojis.com/emojis/images/1643514812/8268/blob-hype.gif" width="24" alt="">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2A56F7?style=for-the-badge&logo=astro&logoColor=white)](https://superc0mputer.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jennifer-wagner-178871230/)
 [![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/jennifer-wagner)
 [![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://superc0mputer.itch.io)
