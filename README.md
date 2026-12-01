@@ -4,6 +4,10 @@ I'm a Games Engineering master's student at [@TUM](https://github.com/tum) and a
 [@Siemens](https://github.com/siemens). I like building interactive experiences that respond to the
 people using them: game AI, XR and serious games.
 
+<p align="center">
+  ✧･ﾟ: *✧･ﾟ:*&nbsp;&nbsp;<a href="https://superc0mputer.github.io"><b>visit my portfolio</b></a>&nbsp;&nbsp;*:･ﾟ✧*:･ﾟ✧
+</p>
+
 ### Let's connect! <img src="https://emojis.slackmojis.com/emojis/images/1643514812/8268/blob-hype.gif" width="24" alt="">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2A56F7?style=for-the-badge&logo=astro&logoColor=white)](https://superc0mputer.github.io)
