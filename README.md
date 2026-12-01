@@ -14,9 +14,3 @@ people using them: game AI, XR and serious games.
 [![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/jennifer-wagner)
 [![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://superc0mputer.itch.io)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jennifer.wagner.contact@gmail.com)
-
-### Tools
-
-- **Engines:** Unity (C#), Unreal Engine (C++), Godot (GDScript)
-- **Platforms:** iOS and visionOS (Swift), Meta Quest, HarmonyOS
-- **Also:** Python, TypeScript, Git, Docker
